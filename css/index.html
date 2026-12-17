@@ -8,11 +8,34 @@
         div {
             background-color: lightblue;
         }
+        /* Child Selector - should be direct child*/ 
+        div > p {
+            color: darkblue;
+            font-size: 18px;
+        }
+        /* Descendant Selector - should select all p at any level within a div */
+        div p {
+            color: darkgreen;
+            font-size: 16px;
+        }
+        
+        *{
+            margin: 0;
+            padding: 0;
+        }
     </style>
 </head>
 <body>
     <div>
         <p>This is a simple paragraph inside a div.</p>
+        <p>This is another paragraph inside the same div.</p>
     </div>
+    
+    <div>
+        <span>
+            <p>This is a paragraph inside a span, which is inside a div.</p>
+        </span>
+    </div>
+    <a href="https://www.google.com">Go to Google</a>
 </body>
 </html>
