@@ -1,41 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS</title>
     <style>
-        div {
-            background-color: lightblue;
-        }
-        /* Child Selector - should be direct child*/ 
-        div > p {
-            color: darkblue;
-            font-size: 18px;
-        }
-        /* Descendant Selector - should select all p at any level within a div */
-        div p {
-            color: darkgreen;
-            font-size: 16px;
-        }
-        
-        *{
-            margin: 0;
-            padding: 0;
-        }
+      @import url("https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&display=swap");
+      div {
+        background-color: lightblue;
+      }
+      /* Child Selector - should be direct child*/
+      div > p {
+        color: darkblue;
+        font-size: 18px;
+      }
+      /* Descendant Selector - should select all p at any level within a div */
+      div p {
+        color: darkgreen;
+        font-size: 16px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .box {
+        height: 200px;
+        margin: 10px;
+      }
+      span {
+        font-family: "Baloo Bhaina 2", sans-serif;
+        font-style: italic;
+        font-weight: bold;
+        text-decoration: underline;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div>
-        <p>This is a simple paragraph inside a div.</p>
-        <p>This is another paragraph inside the same div.</p>
+      <p>This is a simple paragraph inside a div.</p>
+      <p>This is another paragraph inside the same div.</p>
     </div>
-    
+
     <div>
-        <span>
-            <p>This is a paragraph inside a span, which is inside a div.</p>
-        </span>
+      <span>
+        <p>This is a paragraph inside a span, which is inside a div.</p>
+      </span>
     </div>
     <a href="https://www.google.com">Go to Google</a>
-</body>
+
+    <div class="box">This is a box 1.</div>
+    <div class="box">This is a box 2.</div>
+
+    <span>This is a span element.</span>
+  </body>
 </html>
