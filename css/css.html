@@ -5,13 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS</title>
     <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
         /* Attribute Selector */
         [data-x="a"] {
             color: red;
         }
+        .box {
+            display: inline-block;
+            padding: 10px;
+            border: 1px solid black;
+            box-shadow: 5px 5px 5px gray;
+            text-shadow: 2px 2px 2px gray;
+            outline: 2px solid red;
+            outline-offset: 5px;
+            /* Outline doesn't take up space in the layout, it is drawn above the element's content and padding. It does not affect the size or position of the element while border takes up space in the layout, it is part of the element's box model and affects the size and position of the element. */
+        }
+        /* display: none; removes the element and also the space but visibility: hidden; removes the element but keeps the space. */
     </style>
 </head>
 <body>
-    <p data-x="a">This is a simple paragraph.</p>
+    <!-- <p data-x="a">This is a simple paragraph.</p> -->
+
+    <div class="box">This is a simple div.</div>
+    <div class="box">This is a simple div.</div>
 </body>
 </html>
