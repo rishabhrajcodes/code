@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+        body{
+            height: 200vh;
+        }
+        
+        .box{
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+        .box1{
+            background-color: red;
+            position: relative;
+            top: 0px;
+        }
+        /* absolute doesn't reserve space whilte relative does. relative moves object relative to its original position while absolute moves it relative to its nearest positioned ancestor. */
+        .box2{
+            background-color: blue;
+            position: absolute;
+            top: 0px;
+        }
+        .box3{
+            background-color: green;
+        }
+        .box4{
+            background-color: yellow;
+            position: sticky;
+            top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">HTML</div>
+    <div class="box box2">CSS</div>
+    <div class="box box3">JavaScript</div>
+    <div class="box box4">Python</div>
+</body>
+</html>
