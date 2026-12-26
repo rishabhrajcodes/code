@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Website</title>
+    <style>
+      .active {
+        color: white;
+        background-color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="heading">Hello</h1>
+    <p>Welcome to my website.</p>
+
+    <div id="parent">
+      <h1>Heading</h1>
+      <p>Paragraph</p>
+      <button>Click me</button>
+    </div>
+  </body>
+  <script>
+    document.getElementById("heading").textContent = "Welcome!";
+
+    const parent = document.getElementById("parent");
+
+    console.log(parent.children);
+    console.log(parent.firstElementChild);
+    console.log(parent.lastElementChild);
+
+    const heading = document.querySelector("#heading");
+
+    heading.classList.add("active");
+  </script>
+</html>

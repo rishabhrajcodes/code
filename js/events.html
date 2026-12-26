@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+  </head>
+  <body>
+    <div id="container">
+        <h1>Buttons</h1>
+      <button>Button 1</button>
+      <button>Button 2</button>
+      <button>Button 3</button>
+    </div>
+  </body>
+  <script>
+    const container = document.querySelector("#container");
+
+    container.addEventListener("click", (event) => {
+      if (event.target.matches("button")) {
+        console.log(event.target.textContent);
+      }
+    });
+  </script>
+</html>
